@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:paddingVertical="4dp">
+
+    <View
+        android:id="@+id/legend_dot"
+        android:layout_width="8dp"
+        android:layout_height="8dp"
+        android:layout_marginEnd="10dp"
+        android:background="@drawable/bg_circle" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/tv_legend_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Server Name"
+            android:textColor="@color/textColorDim"
+            android:textSize="12sp"
+            android:maxLines="1"
+            android:ellipsize="end"
+            android:fontFamily="@font/harliefont" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=": "
+            android:textColor="@color/textColorDim"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/tv_legend_value"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0 B"
+            android:textColor="@color/colorAccent"
+            android:textSize="12sp"
+            android:fontFamily="@font/harliefont" />
+    </LinearLayout>
+</LinearLayout>

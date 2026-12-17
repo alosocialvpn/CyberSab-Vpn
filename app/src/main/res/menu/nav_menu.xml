@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:icon="@drawable/xupdate"
+        android:enabled="true"
+        android:id="@+id/a_update"
+        android:title="UPDATE"
+        app:showAsAction="ifRoom"/>
+    <item
+        android:icon="@drawable/privacy"
+        android:enabled="true"
+        android:id="@+id/a_tweaks"
+        android:title="PRIVACY"
+        app:showAsAction="always"/>
+    <item
+        android:icon="@drawable/ic_exit"
+        android:enabled="true"
+        android:id="@+id/a_exit"
+        android:title="EXIT"
+        app:showAsAction="always"/>
+</menu>

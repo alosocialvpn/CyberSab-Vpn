@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Basic Colors -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- Light Theme Colors (Main) -->
+    <color name="window_bg">#FFFFFF</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="card_border">#1A000000</color>
+    <color name="textColor">#000000</color>
+    <color name="textColorDim">#757575</color>
+    <color name="colorAccent">#D81B60</color>
+    <color name="colorPrimary">#FFFFFF</color>
+    <color name="colorPrimaryDarkColorDim">#757575</color>
+    <color name="colorPrimaryDark">#F0F0F0</color>
+
+    <!-- RJ Design Colors -->
+    <color name="rj_green">@color/colorAccent</color>
+    <color name="rj_text_gray">#757575</color>
+    <color name="rj_text_black">#000000</color>
+
+    <!-- Status Colors -->
+    <color name="connected_color">#32CD32</color>
+    <color name="dataIn">#32CD32</color>
+    <color name="dataOut">#FF0000</color>
+
+    <!-- Compatibility & Helper Colors -->
+    <color name="test_color">#ff000000</color>
+    <color name="color2">#32CD32</color>
+    <color name="colorConfigType">#fff97910</color>
+    <color name="colorPing">#ff009966</color>
+    <color name="colorPingRed">#ff0000</color>
+    <color name="color_fab_active">#fff97910</color>
+    <color name="color_fab_inactive">#ff9c9c9c</color>
+    <color name="color_secondary">#ff727272</color>
+    <color name="blue">#ff0000ff</color>
+    <color name="bottom_sheet_bg">@color/window_bg</color>
+    <color name="grey_800">#EEEEEE</color>
+    <color name="black_light">#757575</color>
+    <color name="grey_500">#9E9E9E</color>
+    <color name="color_text_light">#000000</color>
+    <color name="white_light">#FFFFFF</color>
+    <color name="hint_d">#9E9E9E</color>
+    <color name="hint_l">#9E9E9E</color>
+    <color name="transparent1">#4f7a7a7a</color>
+    <color name="transparent2">#BDBDBD</color>
+    <color name="windowBackground_light">#FFFFFF</color>
+    <color name="windowBackground_dark">#121212</color>
+    <color name="switch_light">#E0E0E0</color>
+    <color name="flag_iv_color_dark">#1E1E1E</color>
+    <color name="flag_iv_color_light">#F5F5F5</color>
+    <color name="window_nav_light">#FFFFFF</color>
+    <color name="prog_light">#F5F5F5</color>
+    <color name="prog_dark">#1E1E1E</color>
+    <color name="prog_trans_light">#A4F5F5F5</color>
+    <color name="prog_trans_dark">#A41E1E1E</color>
+    <color name="background_color">#FFFFFF</color>
+    <color name="colorText">#000000</color>
+    <color name="home_button_gradiant_start">#F5F5F5</color>
+    <color name="home_button_gradiant_end">#FFFFFF</color>
+    <color name="colorBtnStroke">#D81B60</color>
+    <color name="white_light_card">#F5F5F5</color>
+    <color name="button_save">#757575</color>
+
+    <!-- Light Login Colors -->
+    <color name="login_dark_bg">#FFFFFF</color>
+    <color name="login_dark_field">#F5F5F5</color>
+    <color name="login_dark_accent">#D81B60</color>
+    <color name="login_dark_text">#000000</color>
+    <color name="login_dark_hint">#757575</color>
+    <color name="login_dark_pink">#D81B60</color>
+
+    <color name="jx_icon">@color/colorAccent</color>
+    <color name="jx_shapeEnd">#FFFFFF</color>
+    <color name="jx_shapeStart">#FFFFFF</color>
+    <color name="jx_accountText">#000000</color>
+
+</resources>

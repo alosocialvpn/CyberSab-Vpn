@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/main_window_bg"
+    android:background="@color/window_bg"
+    android:focusable="true"
+    android:focusableInTouchMode="true"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <androidx.drawerlayout.widget.DrawerLayout
+        android:id="@+id/drawer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <!-- Main Content -->
+        <include layout="@layout/custom_layout" />
+
+        <!-- Progress Dialog -->
+        <include
+            android:id="@+id/update_progress_layout"
+            layout="@layout/progdialog"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:visibility="gone" />
+
+        <!-- Left Navigation Drawer -->
+        <com.google.android.material.navigation.NavigationView
+            android:id="@+id/drawerNavigationView"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_gravity="start"
+            app:headerLayout="@layout/navheader"
+            android:background="@drawable/nav_bg_dark"
+            app:itemIconTint="@color/colorAccent"
+            app:itemTextColor="@color/textColor"
+            app:menu="@menu/drawer_menu">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="bottom|center"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/hidden1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="10.0dip"
+                    android:text="© SabDevz copyright 2025"
+                    android:textColor="@color/textColorDim"
+                    android:textSize="8dp" />
+            </LinearLayout>
+        </com.google.android.material.navigation.NavigationView>
+
+        <!-- Right Side Drawer for Logs -->
+        <LinearLayout
+            android:id="@+id/right_drawer_logs"
+            android:layout_width="310dp"
+            android:layout_height="match_parent"
+            android:layout_gravity="end"
+            android:background="@color/window_bg"
+            android:clickable="true"
+            android:focusable="true"
+            android:fitsSystemWindows="true"
+            android:orientation="vertical">
+
+            <!-- Log Header Bar -->
+            <LinearLayout
+                android:id="@+id/log_view"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:background="@color/card_bg"
+                android:elevation="4dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp">
+
+                <ImageView
+                    android:id="@+id/show_log_view"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:src="@drawable/arrow_l"
+                    app:tint="@color/textColor" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:layout_weight="1"
+                    android:text="Connection Logs"
+                    android:textColor="@color/textColor"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <ImageView
+                    android:id="@+id/status_log_menu"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:src="@drawable/ic_cg"
+                    app:tint="@color/textColorDim" />
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/transparent2" />
+
+            <!-- Logs Recycler View -->
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/lRecyclerView"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@color/window_bg"
+                android:clipToPadding="false"
+                android:padding="8dp" />
+        </LinearLayout>
+
+    </androidx.drawerlayout.widget.DrawerLayout>
+</LinearLayout>

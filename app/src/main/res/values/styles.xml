@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="AppTheme" parent="Theme.MaterialComponents.DayNight.NoActionBar.Bridge">
+        <!-- Main theme colors -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+
+        <!-- Window colors -->
+        <item name="android:windowBackground">@color/window_bg</item>
+        <item name="android:navigationBarColor">@color/window_bg</item>
+        <item name="android:statusBarColor">@color/window_bg</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">true</item>
+
+        <!-- Text Colors -->
+        <item name="android:textColor">@color/textColor</item>
+        <item name="android:textColorPrimary">@color/textColor</item>
+        <item name="android:textColorSecondary">@color/textColorDim</item>
+
+        <!-- Dark Mode Fixes (Black lines and input text) -->
+        <item name="colorControlNormal">@color/textColorDim</item>
+        <item name="colorControlActivated">@color/colorAccent</item>
+        <item name="android:editTextColor">@color/textColor</item>
+        <item name="android:textColorHint">@color/textColorDim</item>
+
+        <item name="android:letterSpacing">0.1</item>
+        <item name="android:fontFamily">@font/harliefont</item>
+        <item name="android:textSize">11.0sp</item>
+
+        <item name="popupMenuStyle">@style/mPopupOverlay_d</item>
+        <item name="alertDialogTheme">@style/AppAlertDialog_Dark</item>
+    </style>
+
+    <style name="PanelAnimation">
+        <item name="android:windowEnterAnimation">@anim/slide_in_bottom</item>
+        <item name="android:windowExitAnimation">@anim/slide_out_bottom</item>
+    </style>
+
+    <style name="AppTheme_dark" parent="AppTheme" />
+
+    <style name="AppThemeDialogDark" parent="Theme.MaterialComponents.DayNight.Dialog.Bridge">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:backgroundDimAmount">0.5</item>
+        <item name="android:windowMinWidthMajor">90%</item>
+        <item name="android:windowMinWidthMinor">90%</item>
+
+        <item name="colorAccent">@color/colorAccent</item>
+        <item name="android:textColor">@color/textColor</item>
+        <item name="android:textColorPrimary">@color/textColor</item>
+        <item name="android:textColorHint">@color/textColorDim</item>
+
+        <!-- Fix for black lines/text in Dialog -->
+        <item name="colorControlNormal">@color/textColorDim</item>
+        <item name="colorControlActivated">@color/colorAccent</item>
+        <item name="android:editTextColor">@color/textColor</item>
+
+        <item name="alertDialogTheme">@style/AppAlertDialog_Dark</item>
+        <item name="popupMenuStyle">@style/mPopupOverlay_d</item>
+    </style>
+
+    <style name="AppThemeDialogLight" parent="AppThemeDialogDark" />
+
+    <style name="mPopupOverlay_d" parent="Widget.MaterialComponents.PopupMenu">
+        <item name="android:popupBackground">@color/card_bg</item>
+        <item name="android:itemBackground">@color/card_bg</item>
+        <item name="android:letterSpacing">0.1</item>
+        <item name="android:fontFamily">@font/harliefont</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAppearance">@style/CustomMenuText</item>
+    </style>
+
+    <style name="mPopupOverlay_l" parent="mPopupOverlay_d" />
+
+    <style name="AppAlertDialog_Dark" parent="Theme.MaterialComponents.DayNight.Dialog.Alert.Bridge">
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowIsTranslucent">false</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowBackground">@drawable/bg_round_d</item>
+        <item name="colorAccent">@color/colorAccent</item>
+        <item name="android:textColor">@color/textColor</item>
+        <item name="android:textColorPrimary">@color/textColor</item>
+        <item name="android:textColorHint">@color/textColorDim</item>
+        <item name="android:windowMinWidthMajor">85%</item>
+        <item name="android:windowMinWidthMinor">85%</item>
+    </style>
+
+    <style name="AppAlertDialog_Light" parent="AppAlertDialog_Dark" />
+
+    <style name="ToolbarTitleTheme" parent="@style/TextAppearance.MaterialComponents.Headline6">
+        <item name="android:textSize">15.0sp</item>
+        <item name="android:textColor">@color/textColor</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="ToolbarSubtitleTheme" parent="@style/TextAppearance.MaterialComponents.Subtitle2">
+        <item name="android:letterSpacing">0.1</item>
+        <item name="android:textSize">10.0sp</item>
+        <item name="android:textColor">@color/textColor</item>
+        <item name="android:fontFamily">@font/harliefont</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="PositiveButtonStyle" parent="@style/Widget.MaterialComponents.Button.TextButton.Dialog">
+        <item name="android:textSize">14.0sp</item>
+        <item name="android:textColor">@color/colorAccent</item>
+    </style>
+
+    <style name="MenuStyle" parent="@style/Widget.MaterialComponents.PopupMenu">
+        <item name="android:textColor">@color/textColor</item>
+        <item name="android:itemBackground">@color/card_bg</item>
+        <item name="android:popupBackground">@color/card_bg</item>
+    </style>
+
+    <style name="TextViewTheme_dark" parent="@style/TextAppearance.MaterialComponents.Body2">
+        <item name="android:textColor">@color/textColor</item>
+        <item name="android:textColorHint">@color/textColorDim</item>
+    </style>
+
+    <style name="TextViewTheme_light" parent="TextViewTheme_dark" />
+
+    <style name="ToolbarTheme" parent="ThemeOverlay.MaterialComponents.Light">
+        <item name="android:textColorPrimary">@color/textColor</item>
+        <item name="colorAccent">@color/colorAccent</item>
+        <item name="colorControlNormal">@color/textColor</item>
+    </style>
+
+    <style name="fix_dialog_alert_style" parent="@style/Theme.MaterialComponents.Light.Dialog.Alert">
+        <item name="android:windowBackground">@color/card_bg</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:background">@color/card_bg</item>
+        <item name="colorAccent">@color/colorAccent</item>
+    </style>
+
+    <style name="SplashTheme" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="android:windowBackground">@color/window_bg</item>
+        <item name="android:statusBarColor">@color/colorPrimaryDark</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">true</item>
+    </style>
+
+    <style name="alertDialog">
+        <item name="android:windowEnterAnimation">@anim/bounce</item>
+        <item name="android:windowExitAnimation">@anim/fade_out</item>
+    </style>
+
+    <style name="WindowTitleStyle" parent="@style/TextAppearance.MaterialComponents.Headline6">
+        <item name="android:typeface">serif</item>
+        <item name="android:textColor">@color/colorAccent</item>
+    </style>
+
+    <style name="AppAlertDialog_full_Dark" parent="Theme.MaterialComponents.Light.NoActionBar.Bridge">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowBackground">@color/window_bg</item>
+    </style>
+
+    <style name="AppAlertDialog_full_Light" parent="AppAlertDialog_full_Dark" />
+
+    <style name="TransparentDialog" parent="Theme.MaterialComponents.Light.Dialog">
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+    </style>
+
+    <style name="dialogWindowAnim" parent="@android:style/Animation">
+        <item name="android:windowEnterAnimation">@anim/alpha_in</item>
+        <item name="android:windowExitAnimation">@anim/alpha_out</item>
+    </style>
+
+    <style name="CustomMenuText" parent="TextAppearance.AppCompat.Widget.PopupMenu.Large">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/textColor</item>
+        <item name="android:fontFamily">@font/harliefont</item>
+    </style>
+</resources>

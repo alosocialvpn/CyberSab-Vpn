@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Background color ng box (dark blue/gray para bumagay sa theme) -->
+    <solid android:color="#121D2D" />
+
+    <!-- Eto yung Border/Box line. Ginawa kong mas maliwanag at 1.5dp ang kapal -->
+    <stroke
+        android:width="1.5dp"
+        android:color="#66FFFFFF" /> <!-- Semi-transparent white border -->
+
+    <corners android:radius="12dp" />
+</shape>

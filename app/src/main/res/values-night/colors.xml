@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Basic Colors -->
+    <color name="black">#FFFFFF</color>
+    <color name="white">#000000</color>
+
+    <!-- Dark Theme Colors -->
+    <color name="window_bg">#121212</color>
+    <color name="card_bg">#1E1E1E</color>
+    <color name="card_border">#20FFFFFF</color>
+    <color name="textColor">#FFFFFF</color>
+    <color name="textColorDim">#B0B0B0</color>
+    <color name="colorPrimary">#121212</color>
+    <color name="colorPrimaryDark">#000000</color>
+
+    <!-- RJ Design Colors -->
+    <color name="rj_text_gray">#B0B0B0</color>
+    <color name="rj_text_black">#FFFFFF</color>
+
+    <!-- Compatibility & Helper Colors -->
+    <color name="grey_800">#333333</color>
+    <color name="black_light">#E0E0E0</color>
+    <color name="grey_500">#757575</color>
+    <color name="color_text_light">#E0E0E0</color>
+    <color name="white_light">#1E1E1E</color>
+    <color name="hint_d">#757575</color>
+    <color name="hint_l">#757575</color>
+    <color name="windowBackground_light">#121212</color>
+    <color name="windowBackground_dark">#121212</color>
+    <color name="switch_light">#333333</color>
+    <color name="flag_iv_color_dark">#1E1E1E</color>
+    <color name="flag_iv_color_light">#1E1E1E</color>
+    <color name="window_nav_light">#121212</color>
+    <color name="prog_light">#1E1E1E</color>
+    <color name="prog_dark">#1E1E1E</color>
+    <color name="background_color">#121212</color>
+    <color name="colorText">#FFFFFF</color>
+    <color name="home_button_gradiant_start">#1E1E1E</color>
+    <color name="home_button_gradiant_end">#121212</color>
+    <color name="white_light_card">#1E1E1E</color>
+
+    <!-- Dark Login Colors -->
+    <color name="login_dark_bg">#121212</color>
+    <color name="login_dark_field">#1E1E1E</color>
+    <color name="login_dark_text">#FFFFFF</color>
+    <color name="login_dark_hint">#B0B0B0</color>
+
+    <color name="jx_shapeEnd">#121212</color>
+    <color name="jx_shapeStart">#121212</color>
+    <color name="jx_accountText">#FFFFFF</color>
+</resources>

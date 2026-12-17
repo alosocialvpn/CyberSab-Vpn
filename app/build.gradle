@@ -1,0 +1,162 @@
+plugins {
+    alias(libs.plugins.android.application)
+    alias(libs.plugins.kotlin.android)
+    id 'stringfog'
+}
+
+android {
+    namespace 'com.cybersabvpn.sabdevz'
+    compileSdk 37
+
+    signingConfigs {
+        release {
+            keyAlias 'mediatekvpn'
+            keyPassword 'mediatekvpn'
+            storeFile file('../key/mediatekvpn')
+            storePassword 'mediatekvpn'
+            v1SigningEnabled true
+            v2SigningEnabled true
+        }
+    }
+
+    defaultConfig {
+        applicationId "com.cybersabvpn.sabdevz"
+        minSdk 24
+        //noinspection OldTargetApi
+        targetSdk 36
+        versionCode 100
+        versionName "cybersab v1.100"
+        ndk {
+            //noinspection ChromeOsAbiSupport
+            abiFilters 'armeabi-v7a', 'arm64-v8a'
+        }
+        externalNativeBuild {
+            cmake {
+                arguments "-DANDROID_SUPPORT_FLEXIBLE_PAGE_SIZES=ON"
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles(
+                    getDefaultProguardFile("proguard-android-optimize.txt"),
+                    "proguard-rules.pro"
+            )
+            signingConfig signingConfigs.release
+        }
+
+        debug {
+            ndk.debugSymbolLevel = null
+        }
+    }
+
+    externalNativeBuild {
+        cmake {
+            path "src/main/cpp/CMakeLists.txt"
+            version "3.22.1"
+        }
+    }
+
+    buildFeatures {
+        buildConfig = true
+        aidl = true
+        viewBinding true
+    }
+    compileOptions {
+        coreLibraryDesugaringEnabled true
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    kotlinOptions {
+        jvmTarget = '17'
+    }
+
+    packaging {
+        jniLibs {
+            useLegacyPackaging = true
+            pickFirsts += [
+                    "**/libdns.so",
+                    "**/libh3.so",
+                    "**/libovpncli.so"
+            ]
+            keepDebugSymbols += [
+                    "**/libdns.so",
+                    "**/libh3.so",
+                    "**/libovpncli.so"
+            ]
+        }
+    }
+    lint {
+        abortOnError false
+        checkAllWarnings true
+        checkDependencies true
+        checkReleaseBuilds true
+        disable 'MissingTranslation'
+        ignoreWarnings false
+        quiet true
+    }
+
+
+}
+
+import com.github.megatronking.stringfog.plugin.kg.RandomKeyGenerator
+import com.github.megatronking.stringfog.plugin.StringFogMode
+
+stringfog {
+    implementation 'com.github.megatronking.stringfog.xor.StringFogImpl'
+    packageName 'com.cybersabvpn.sabdevz'
+    enable true
+    fogPackages = ['com.cybersabvpn.sabdevz', 'com.v2ray.ang']
+    kg new RandomKeyGenerator()
+    mode StringFogMode.base64
+}
+
+dependencies {
+    implementation libs.appcompat
+    implementation libs.material
+    implementation libs.constraintlayout
+    implementation libs.core.ktx
+    implementation libs.lifecycle.viewmodel.ktx
+    implementation libs.androidx.work.runtime
+    implementation libs.circular.progress.view
+    implementation fileTree(dir: 'libs', include: ['*.aar', '*.jar'], exclude: [])
+    implementation libs.androidx.palette.ktx
+    implementation libs.rxjava
+    implementation libs.minidns.hla
+    implementation libs.okhttp
+    implementation libs.mmkv.static
+    implementation libs.gson
+    implementation libs.core
+    implementation libs.rxandroid
+    implementation libs.androidx.preference.ktx
+    implementation libs.junit
+    implementation libs.neumorphism
+    implementation libs.lottie
+    implementation libs.toggle
+    implementation libs.xor
+    implementation libs.androidx.lifecycle.runtime.ktx
+    implementation libs.androidx.lifecycle.common.java8
+    implementation libs.androidx.swiperefreshlayout
+    //noinspection UseTomlInstead
+    implementation 'com.github.sabdevz-app:Livemap:v1.0.30'
+    implementation libs.androidx.activity.v190
+
+    // Ensure appcompat is also current
+    implementation libs.appcompat
+    implementation libs.toasty
+    coreLibraryDesugaring libs.desugar.jdk.libs
+    implementation libs.mpandroidchart
+    implementation libs.androidx.core.splashscreen
+    implementation libs.volley
+}
+
+tasks.configureEach { task ->
+    if (task.name.contains("AarMetadata")) {
+        task.enabled = false
+    }
+}
+

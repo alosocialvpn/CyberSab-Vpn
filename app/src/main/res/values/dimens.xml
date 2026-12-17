@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="padding">16.0dip</dimen>
+    <dimen name="padding_end">16.0dip</dimen>
+    <dimen name="padding_start">16.0dip</dimen>
+    <dimen name="png_height">24.0dip</dimen>
+    <dimen name="layout_margin_spacing">8.0dip</dimen>
+    <dimen name="layout_margin_top_height">16.0dip</dimen>
+    <dimen name="server_height">72.0dip</dimen>
+    <dimen name="sub_height">90.0dip</dimen>
+</resources>

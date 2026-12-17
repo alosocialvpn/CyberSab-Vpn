@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:id="@+id/main_window_bg"
+    android:background="@color/colorPrimary"
+    tools:context=".activities.LoginActivity">
+	<LinearLayout
+		android:layout_width="match_parent"
+		android:layout_height="match_parent"
+		android:orientation="vertical"
+		android:layout_marginTop="10dp"
+		android:gravity="center"
+		android:background="@drawable/loginbkg"
+		tools:context=".activities.LoginActivity">
+
+		<androidx.cardview.widget.CardView
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:layout_margin="30dp"
+			app:cardCornerRadius="30dp"
+			app:cardElevation="20dp"
+			android:background="@drawable/custom_edittext">
+
+			<LinearLayout
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:orientation="vertical"
+				android:layout_gravity="center_horizontal"
+				android:padding="24dp">
+
+
+				<TextView
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:text="Login Your Account"
+					android:id="@+id/loginText"
+					android:textSize="26sp"
+					android:textAlignment="center"
+					android:textStyle="bold"
+					android:textColor="@color/colorPrimary"/>
+
+				<EditText
+					android:layout_width="match_parent"
+					android:layout_height="50dp"
+					android:id="@+id/login_username"
+					android:background="@drawable/custom_edittext"
+					android:drawableStart="@drawable/baseline_account_box_24"
+					android:drawableTint="@color/black"
+					android:drawablePadding="8dp"
+					android:hint="Username"
+					android:padding="8dp"
+					android:textColor="@color/black"
+					android:textColorHighlight="@color/cardview_dark_background"
+					android:layout_marginTop="40dp"/>
+
+				<EditText
+					android:layout_width="match_parent"
+					android:layout_height="50dp"
+					android:id="@+id/login_password"
+					android:background="@drawable/custom_edittext"
+					android:drawableStart="@drawable/key"
+					android:drawablePadding="8dp"
+					android:hint="Password"
+					android:padding="8dp"
+					android:inputType="textPassword"
+					android:textColor="@color/black"
+					android:drawableTint="@color/black"
+					android:textColorHighlight="@color/cardview_dark_background"
+					android:layout_marginTop="20dp"/>
+				<CheckBox
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:layout_marginTop="3dp"
+					android:id="@+id/login_checkbox"
+					android:text="Show Password"/>
+				<Button
+					android:layout_width="match_parent"
+					android:layout_height="60dp"
+					android:id="@+id/login_button"
+					android:text="Login"
+					android:textSize="18sp"
+					android:textColor="@color/white"
+					android:layout_marginTop="30dp"
+					android:background="@drawable/card_frame3"
+					app:cornerRadius = "20dp"/>
+
+			</LinearLayout>
+
+		</androidx.cardview.widget.CardView>
+
+		<TextView
+            android:focusable="true"
+            android:visibility="gone"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:padding="8dp"
+			android:text="Not yet registered? SignUp Now"
+			android:textSize="14sp"
+			android:textAlignment="center"
+			android:clickable="true"
+			android:onClick="openWeb"
+			android:textColor="@color/blue"
+			android:layout_marginBottom="20dp"/>
+
+		<TextView
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:padding="8dp"
+			android:text="© Raicha Copyright 2025"
+			android:textSize="14sp"
+			android:textAlignment="center"
+			android:textColor="@color/black"
+			android:layout_marginBottom="25dp"/>
+
+	</LinearLayout>
+
+	<LinearLayout
+		android:id="@+id/shan_progress"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:layout_alignParentBottom="true"
+		android:orientation="vertical">
+
+		<include
+			layout="@layout/progdialog"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content" />
+
+	</LinearLayout>
+</RelativeLayout>

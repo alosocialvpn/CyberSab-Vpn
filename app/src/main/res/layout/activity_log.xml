@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_height="wrap_content"
+    android:layout_width="match_parent"
+    android:background="@color/transparent"
+    android:layout_weight="1">
+
+    <LinearLayout
+        android:visibility="visible"
+        android:layout_height="wrap_content"
+        android:layout_width="match_parent"
+        app:layout_behavior="com.google.android.material.bottomsheet.BottomSheetBehavior"
+        android:gravity="center"
+        android:background="@color/transparent"
+        app:behavior_peekHeight="50dp"
+        android:orientation="vertical"
+        app:behavior_hideable="false"
+        android:id="@+id/log_bottom_sheet">
+
+        <View
+            android:layout_height="1dp"
+            android:layout_width="match_parent"
+            android:background="@color/transparent2" />
+
+        <LinearLayout
+            android:layout_height="50dp"
+            android:layout_width="match_parent"
+            android:background="@color/card_bg"
+            android:gravity="center|start"
+            android:orientation="horizontal"
+            android:id="@+id/log_view"
+            android:layout_gravity="center">
+
+            <ImageView
+                android:layout_height="25dp"
+                android:layout_width="25dp"
+                app:tint="@color/textColor"
+                android:layout_marginEnd="10dp"
+                android:layout_marginStart="20dp"
+                app:srcCompat="@drawable/ic_hide_set"
+                android:id="@+id/show_log_view" />
+
+            <LinearLayout
+                android:layout_height="wrap_content"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:gravity="center|start"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_width="match_parent"
+                    android:gravity="center|start"
+                    android:fontFamily="serif"
+                    android:textAppearance="?android:attr/textAppearanceSmall"
+                    android:scaleY="0.9"
+                    android:textSize="11sp"
+                    android:maxLines="1"
+                    android:textColor="@color/textColor"
+                    android:text="Check Logs..."
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+
+            <ImageView
+                android:layout_height="25dp"
+                android:layout_width="40dp"
+                android:id="@+id/status_log_menu"
+                app:tint="@color/textColorDim"
+                app:srcCompat="@drawable/ic_cg"
+                android:layout_gravity="center" />
+
+        </LinearLayout>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:background="@color/window_bg"
+            android:id="@+id/lRecyclerView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+    </LinearLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

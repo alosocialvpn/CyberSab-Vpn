@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_height="match_parent"
+    android:layout_width="match_parent"
+    android:id="@+id/main_adapt_bg"
+    android:background="@color/window_bg"
+    android:layout_weight="1.0">
+
+    <LinearLayout
+        android:layout_height="match_parent"
+        android:layout_width="match_parent"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent"
+            android:id="@+id/config_bord_title"
+            android:background="@color/card_bg"
+            android:orientation="vertical"
+            android:paddingBottom="10dp">
+
+            <TextView
+                android:layout_gravity="center"
+                android:layout_height="wrap_content"
+                android:layout_width="wrap_content"
+                android:id="@+id/config_title"
+                android:fontFamily="serif"
+                android:text="Choose A Location"
+                android:textColor="@color/textColor"
+                android:textStyle="bold"
+                android:textSize="18.0sp"
+                android:layout_marginBottom="10.0dip"
+                android:layout_marginTop="15.0dip" />
+
+            <RelativeLayout
+                android:layout_height="40dp"
+                android:layout_width="match_parent"
+                android:background="@drawable/border_normal"
+                android:padding="2dp"
+                android:layout_marginLeft="20dp"
+                android:layout_marginRight="20dp"
+                android:layout_marginBottom="5dp">
+
+                <EditText
+                    android:id="@+id/config_search"
+                    android:layout_height="match_parent"
+                    android:layout_width="match_parent"
+                    android:background="@color/transparent"
+                    android:gravity="center|left"
+                    android:hint="Search here"
+                    android:imeOptions="actionSearch"
+                    android:inputType="text"
+                    android:paddingLeft="15dp"
+                    android:paddingRight="40dp"
+                    android:singleLine="true"
+                    android:textColor="@color/textColor"
+                    android:textColorHint="@color/textColorDim"
+                    android:textSize="13.0sp" />
+
+                <ImageView
+                    android:id="@+id/search_btn"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="5dp"
+                    android:padding="5dp"
+                    android:src="?android:attr/actionModeWebSearchDrawable"
+                    app:tint="@color/colorAccent" />
+
+                <ImageView
+                    android:id="@+id/clear_btn"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:layout_centerVertical="true"
+                    android:layout_toStartOf="@+id/search_btn"
+                    android:padding="6dp"
+                    android:src="@drawable/ic_close"
+                    android:visibility="gone"
+                    app:tint="@color/textColorDim" />
+
+            </RelativeLayout>
+
+        </LinearLayout>
+
+        <View
+            android:layout_height="1dp"
+            android:layout_width="match_parent"
+            android:background="@color/transparent2" />
+
+        <LinearLayout
+            android:id="@+id/show_random_l"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="5dp"
+            android:layout_marginLeft="15dp"
+            android:layout_marginRight="15dp"
+            android:background="@drawable/border_normal"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="8dp">
+
+            <com.cybersabvpn.sabdevz.view.RoundCornerLayout
+                android:layout_height="35dp"
+                android:layout_width="35dp"
+                app:cornerRadius="100dp">
+                <RelativeLayout
+                    android:layout_height="match_parent"
+                    android:layout_width="match_parent"
+                    android:id="@+id/mIcon_card"
+                    android:background="@color/transparent">
+
+                    <ImageView
+                        android:layout_height="35dp"
+                        android:layout_width="35dp"
+                        android:layout_gravity="center"
+                        android:src="@drawable/ic_random"
+                        android:id="@+id/icon"
+                        app:tint="@color/colorAccent" />
+
+                </RelativeLayout>
+            </com.cybersabvpn.sabdevz.view.RoundCornerLayout>
+
+            <LinearLayout
+                android:layout_height="wrap_content"
+                android:layout_width="0dp"
+                android:orientation="vertical"
+                android:layout_weight="1"
+                android:layout_marginStart="12dp">
+
+                <TextView
+                    android:id="@+id/use_random1"
+                    android:layout_height="wrap_content"
+                    android:layout_width="match_parent"
+                    android:textColor="@color/textColor"
+                    android:textStyle="bold"
+                    android:textSize="13sp"
+                    android:text="Auto select servers"/>
+
+                <TextView
+                    android:id="@+id/use_random2"
+                    android:layout_height="wrap_content"
+                    android:layout_width="match_parent"
+                    android:textColor="@color/textColorDim"
+                    android:textSize="10sp"
+                    android:text="Random" />
+
+            </LinearLayout>
+
+            <RelativeLayout
+                android:id="@+id/name3_ly"
+                android:layout_height="wrap_content"
+                android:layout_width="wrap_content"
+                android:background="@drawable/shandevz_tag_frame"
+                android:paddingHorizontal="8dp"
+                android:paddingVertical="2dp">
+
+                <TextView
+                    android:id="@+id/name3"
+                    android:layout_height="wrap_content"
+                    android:layout_width="wrap_content"
+                    android:gravity="center"
+                    android:textSize="9dp"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:text="AUTO" />
+
+            </RelativeLayout>
+
+        </LinearLayout>
+
+        <View
+            android:id="@+id/random_space_lay"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:visibility="gone" />
+
+        <com.cybersabvpn.sabdevz.view.swipe.DragListView
+            android:id="@+id/config_listview"
+            android:layout_height="0dp"
+            android:layout_width="match_parent"
+            android:layout_marginHorizontal="10dp"
+            android:layout_weight="1" />
+
+        <View
+            android:layout_height="1dp"
+            android:layout_width="match_parent"
+            android:background="@color/transparent2" />
+
+        <RelativeLayout
+            android:visibility="gone"
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent"
+            android:padding="10dp">
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/config_btn_close"
+                android:layout_width="120dp"
+                android:layout_height="40dp"
+                android:layout_alignParentEnd="true"
+                app:cardBackgroundColor="@color/colorAccent"
+                app:cardCornerRadius="8dp"
+                app:cardElevation="0dp">
+
+                <TextView
+                    android:id="@+id/config_btn_closetv"
+                    android:layout_height="match_parent"
+                    android:layout_width="match_parent"
+                    android:gravity="center"
+                    android:textSize="9dp"
+                    android:textColor="@color/window_bg"
+                    android:textStyle="bold"
+                    android:letterSpacing="0.1"
+                    android:text="CLOSE" />
+
+            </androidx.cardview.widget.CardView>
+
+        </RelativeLayout>
+
+    </LinearLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

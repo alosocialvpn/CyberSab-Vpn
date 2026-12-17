@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Shadow Effect -->
+    <item android:left="0dp" android:top="0dp">
+        <shape>
+            <solid android:color="@color/transparent2" />
+            <!-- Indibidwal na corners para sa shadow -->
+            <corners
+                android:topLeftRadius="0dp"
+                android:topRightRadius="10dp"
+                android:bottomLeftRadius="10dp"
+                android:bottomRightRadius="10dp" />
+        </shape>
+    </item>
+
+    <!-- Card Border and Background -->
+    <item android:bottom="0dp" android:right="0dp">
+        <shape>
+            <solid android:color="@color/card_bg" />
+            <stroke android:width="1.2dp" android:color="@color/colorAccent" />
+            <!-- Indibidwal na corners para sa main card -->
+            <corners
+                android:topLeftRadius="0dp"
+                android:topRightRadius="10dp"
+                android:bottomLeftRadius="10dp"
+                android:bottomRightRadius="10dp" />
+        </shape>
+    </item>
+</layer-list>

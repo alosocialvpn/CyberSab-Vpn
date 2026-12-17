@@ -1,0 +1,906 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main_content"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/window_bg"
+    android:fitsSystemWindows="true"
+    android:focusable="true"
+    android:focusableInTouchMode="true">
+
+    <LinearLayout
+        android:id="@+id/topPanel"
+        android:layout_width="match_parent"
+        android:layout_height="50.0dip"
+        android:background="@color/transparent"
+        android:gravity="center|top"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="45.0dip"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <RelativeLayout
+                android:layout_width="45.0dip"
+                android:layout_height="45.0dip"
+                android:gravity="start|center">
+
+                <ImageView
+                    android:id="@+id/btn_menu"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_margin="4.0dip"
+                    android:src="@drawable/bq5"
+                    app:tint="@color/colorAccent" />
+            </RelativeLayout>
+
+            <!-- ... existing code (btn_menu RelativeLayout) ... -->
+
+            <LinearLayout
+                android:layout_width="0.0dip"
+                android:layout_height="wrap_content"
+                android:layout_weight="1.0"
+                android:layout_marginTop="5.0dip"
+                android:layout_marginStart="8dp"
+                android:layout_gravity="center_vertical"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="start|center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/main_tl1"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="serif"
+                        android:text="@string/app_name"
+                        android:textColor="@color/colorAccent"
+                        android:textSize="19.0sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="start"
+                    android:text="@string/fast_and_secure"
+                    android:textColor="@color/textColorDim"
+                    android:textSize="9.0sp" />
+            </LinearLayout>
+
+            <!-- ... rest of the layout (toggle buttons) ... -->
+
+            <RelativeLayout
+                android:layout_width="35.0dip"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:padding="4.0dip">
+
+                <ImageView
+                    android:id="@+id/btn_image_toggle"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:src="@drawable/ic_sun"
+                    app:tint="@color/colorAccent" />
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:layout_width="35.0dip"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:padding="4.0dip">
+
+                <ImageView
+                    android:id="@+id/popmenu"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:src="@drawable/ic_cg"
+                    app:tint="@color/colorAccent" />
+            </RelativeLayout>
+
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Floating Bottom Nav Container -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/bottom_nav_container"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="12dp"
+        app:cardBackgroundColor="@color/card_bg"
+        app:cardCornerRadius="20dp"
+        app:cardElevation="10dp"
+        app:cardMaxElevation="10dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:baselineAligned="false"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:paddingStart="4dp"
+            android:paddingEnd="4dp">
+
+            <LinearLayout
+                android:id="@+id/b_update"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1.0"
+                android:background="?android:attr/selectableItemBackgroundBorderless"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <ImageView
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:scaleType="centerInside"
+                    android:src="@drawable/ic_updates"
+                    app:tint="@color/jx_icon" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="UPDATE"
+                    android:textColor="@color/colorAccent"
+                    android:textSize="10sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/nav_usage_bottom"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1.0"
+                android:background="?android:attr/selectableItemBackgroundBorderless"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <ImageView
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:scaleType="centerInside"
+                    android:src="@drawable/ic_bar_chart"
+                    app:tint="@color/jx_icon" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="USAGE"
+                    android:textColor="@color/colorAccent"
+                    android:textSize="10sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/c_privacy"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1.0"
+                android:background="?android:attr/selectableItemBackgroundBorderless"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <ImageView
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:scaleType="centerInside"
+                    android:src="@drawable/ic_webhook"
+                    app:tint="@color/jx_icon" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="PRIVACY"
+                    android:textColor="@color/colorAccent"
+                    android:textSize="10sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/c_logs"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1.0"
+                android:background="?android:attr/selectableItemBackgroundBorderless"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <ImageView
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:scaleType="centerInside"
+                    android:src="@drawable/ic_logs"
+                    app:tint="@color/jx_icon" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="LOGS"
+                    android:textColor="@color/colorAccent"
+                    android:textSize="10sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:visibility="gone"
+                android:id="@+id/n_clear"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1.0"
+                android:background="?android:attr/selectableItemBackgroundBorderless"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <ImageView
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:scaleType="centerInside"
+                    android:src="@drawable/ic_exit"
+                    app:tint="@color/jx_icon" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="EXIT"
+                    android:textColor="@color/colorAccent"
+                    android:textSize="10sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_below="@+id/topPanel"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@id/bottom_nav_container"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:paddingBottom="20dp">
+
+            <RelativeLayout
+                android:id="@+id/circleContainer"
+                android:layout_width="match_parent"
+                android:layout_height="120dp">
+
+                <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+                    <com.sabdevz.widget.LiveMapView
+                        android:id="@+id/liveMap"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent" />
+                </FrameLayout>
+
+                <TextView
+                    android:visibility="gone"
+                    android:id="@+id/iplocal"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentTop="true"
+                    android:layout_centerInParent="true"
+                    android:gravity="center"
+                    android:text="X.X.X.X"
+                    android:textAppearance="?android:attr/textAppearanceSmall"
+                    android:textColor="@color/colorText"
+                    android:textSize="8sp"
+                    android:textStyle="bold"
+                    android:typeface="serif" />
+            </RelativeLayout>
+
+            <!-- Logo Section -->
+            <RelativeLayout
+                android:visibility="gone"
+                android:layout_marginTop="10dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/transparent"
+                android:gravity="center">
+
+                <ImageView
+                    android:id="@+id/appIcon"
+                    android:layout_width="110.0dip"
+                    android:layout_height="110.0dip"
+                    android:layout_centerInParent="true"
+                    android:src="@drawable/ic_app_icon" />
+
+                <LinearLayout
+                    android:id="@+id/graphlay"
+                    android:layout_width="match_parent"
+                    android:layout_height="110.0dip"
+                    android:layout_marginStart="10.0dip"
+                    android:layout_marginEnd="10.0dip"
+                    android:gravity="center"
+                    android:layout_gravity="center"
+                    android:orientation="horizontal">
+
+
+                    <com.github.mikephil.charting.charts.LineChart
+                        android:id="@+id/line_chart"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_gravity="center"
+                        android:layout_margin="8dp" />
+                </LinearLayout>
+            </RelativeLayout>
+
+            <!-- Stats Bar -->
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingStart="35dp"
+                android:paddingEnd="35dp">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentStart="true"
+                    android:gravity="center_vertical">
+
+                    <ImageView
+                        android:layout_width="14dp"
+                        android:layout_height="14dp"
+                        android:src="@drawable/ic_download"
+                        app:tint="@color/colorAccent" />
+
+                    <TextView
+                        android:id="@+id/bytes_in"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="5dp"
+                        android:paddingTop="5dp"
+                        android:text="0KB"
+                        android:textColor="@color/textColor"
+                        android:textSize="10sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tunnel_spin"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerInParent="true"
+                    android:text="DIRECT"
+                    android:textColor="@color/textColor"
+                    android:textSize="9sp"
+                    android:textStyle="bold" />
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:id="@+id/bytes_out"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="5dp"
+                        android:paddingTop="5dp"
+                        android:text="0KB"
+                        android:textColor="@color/textColor"
+                        android:textSize="10sp"
+                        android:textStyle="bold"
+                        android:gravity="center_vertical" />
+
+                    <ImageView
+                        android:layout_width="14dp"
+                        android:layout_height="14dp"
+                        android:src="@drawable/ic_upload"
+                        app:tint="@color/colorAccent" />
+                </LinearLayout>
+            </RelativeLayout>
+
+            <TextView
+                android:id="@+id/status"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="Disconnected"
+                android:textColor="@color/dataOut"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <!-- Info Bar -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:gravity="center"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/config_version"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Config Version: 400"
+                    android:textColor="@color/textColorDim"
+                    android:textSize="9sp" />
+
+                <View
+                    android:layout_width="0.5dp"
+                    android:layout_height="10dp"
+                    android:layout_marginStart="6dp"
+                    android:layout_marginEnd="6dp"
+                    android:background="#BDBDBD" />
+
+                <TextView
+                    android:id="@+id/ip_text_view"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="192.168.100.74"
+                    android:textColor="@color/textColorDim"
+                    android:textSize="9sp" />
+
+                <View
+                    android:layout_width="0.5dp"
+                    android:layout_height="10dp"
+                    android:layout_marginStart="5dp"
+                    android:layout_marginEnd="5dp"
+                    android:background="#BDBDBD" />
+
+                <TextView
+                    android:id="@+id/duration"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="00:00:00"
+                    android:textColor="@color/textColorDim"
+                    android:textSize="9sp" />
+            </LinearLayout>
+
+            <!-- CARDS (Assuming these are handled correctly in Java) -->
+            <!-- LOCATION CARD -->
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="18dp"
+                android:layout_marginTop="5dp"
+                android:layout_marginEnd="18dp">
+
+                <LinearLayout
+                    android:id="@+id/sSpin"
+                    android:layout_width="match_parent"
+                    android:layout_height="55dp"
+                    android:layout_marginTop="6dp"
+                    android:background="@drawable/rj_card_bg"
+                    android:gravity="center_vertical"
+                    android:padding="2dp">
+
+                    <ImageView
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        android:layout_marginStart="8dp"
+                        android:background="@drawable/rj_icon_bg"
+                        android:padding="5dp"
+                        android:src="@drawable/server_locations"
+                        app:tint="@color/colorAccent" />
+
+                    <com.cybersabvpn.sabdevz.view.RoundCornerLayout
+                        android:layout_width="35.0dip"
+                        android:layout_height="35.0dip"
+                        android:layout_marginStart="5dp"
+                        app:cornerRadius="100.0dip"
+                        app:topLeftEnabled="true"
+                        app:topRightEnabled="true"
+                        app:bottomLeftEnabled="true"
+                        app:bottomRightEnabled="true">
+
+
+                        <RelativeLayout
+                            android:id="@+id/sicon_card"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@color/transparent">
+
+                            <ImageView
+                                android:id="@+id/sicon"
+                                android:layout_width="30dp"
+                                android:layout_height="30dp"
+                                android:layout_centerInParent="true"
+                                android:padding="1.0dip"
+                                android:scaleType="centerInside"
+                                android:src="@drawable/ic_app_icon" />
+                        </RelativeLayout>
+                    </com.cybersabvpn.sabdevz.view.RoundCornerLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="10dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/sname1"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="PREMIUM OVPN SERVER 7 ✅"
+                            android:textColor="@color/textColor"
+                            android:textSize="10.5sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/sname3"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="{RJ Tunnel Company}"
+                            android:textColor="@color/colorAccent"
+                            android:textSize="9sp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/btn_custom_add_server"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="10dp"
+                        android:background="?attr/selectableItemBackgroundBorderless"
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:padding="5dp">
+
+                        <ImageView
+                            android:id="@+id/addimg_server"
+                            android:layout_width="22dp"
+                            android:layout_height="22dp"
+                            android:src="@drawable/baseline_playlist_add_24"
+                            app:tint="@color/colorAccent" />
+
+                        <TextView
+                            android:id="@+id/addTxt_server"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="1dp"
+                            android:text="CREATE"
+                            android:textColor="@color/colorAccent"
+                            android:textSize="8sp" />
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tv_server_label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="15dp"
+                    android:background="@color/window_bg"
+                    android:elevation="1dp"
+                    android:paddingStart="4dp"
+                    android:paddingEnd="4dp"
+                    android:text="SERVER"
+                    android:textColor="@color/colorAccent"
+                    android:textSize="8.5sp"
+                    android:textStyle="bold" />
+            </RelativeLayout>
+
+            <!-- NETWORK CARD -->
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="18dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="18dp">
+
+                <LinearLayout
+                    android:id="@+id/pSpin"
+                    android:layout_width="match_parent"
+                    android:layout_height="55dp"
+                    android:layout_marginTop="6dp"
+                    android:background="@drawable/rj_card_bg"
+                    android:gravity="center_vertical"
+                    android:padding="2dp">
+
+                    <ImageView
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        android:layout_marginStart="8dp"
+                        android:background="@drawable/rj_icon_bg"
+                        android:padding="5dp"
+                        android:src="@drawable/network_option"
+                        app:tint="@color/colorAccent" />
+
+                    <com.cybersabvpn.sabdevz.view.RoundCornerLayout
+                        android:layout_width="35.0dip"
+                        android:layout_height="35.0dip"
+                        app:cornerRadius="100.0dip"
+                        android:layout_marginStart="5dp"
+                        app:topLeftEnabled="true"
+                        app:topRightEnabled="true"
+                        app:bottomLeftEnabled="true"
+                        app:bottomRightEnabled="true">
+
+
+                        <RelativeLayout
+                            android:id="@+id/picon_card"
+                            android:layout_width="35.0dip"
+                            android:layout_height="35.0dip"
+                            android:background="@color/transparent">
+
+                            <ImageView
+                                android:id="@+id/picon"
+                                android:layout_width="30.0dip"
+                                android:layout_height="30.0dip"
+                                android:layout_centerInParent="true"
+                                android:padding="1.0dip"
+                                android:src="@drawable/ic_app_icon" />
+                        </RelativeLayout>
+                    </com.cybersabvpn.sabdevz.view.RoundCornerLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="10dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/pname1"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="WIFI-DATA&amp;GAMING ✅"
+                            android:textColor="@color/textColor"
+                            android:textSize="10.5sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/payload_info"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="{Select 1 and 2 number server}"
+                            android:textColor="@color/colorAccent"
+                            android:textSize="9sp" />
+                    </LinearLayout>
+
+                    <RelativeLayout
+                        android:id="@+id/network_tag_ly"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/tunnel_bg"
+                        android:gravity="center"
+                        android:visibility="gone"
+                        android:padding="1.0dip">
+
+                        <TextView
+                            android:id="@+id/pname3"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:paddingLeft="3.0dip"
+                            android:paddingRight="3.0dip"
+                            android:singleLine="true"
+                            android:text="HTTP PROXY"
+                            android:fontFamily="serif"
+                            android:textColor="@color/white"
+                            android:textSize="8.0sp"
+                            android:textStyle="bold" />
+                    </RelativeLayout>
+
+                    <LinearLayout
+                        android:id="@+id/btn_custom_add_network"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="10dp"
+                        android:background="?attr/selectableItemBackgroundBorderless"
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:padding="5dp">
+
+                        <ImageView
+                            android:id="@+id/addimg"
+                            android:layout_width="22dp"
+                            android:layout_height="22dp"
+                            android:src="@drawable/baseline_playlist_add_24"
+                            app:tint="@color/colorAccent" />
+
+                        <TextView
+                            android:id="@+id/addTxt"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="1dp"
+                            android:text="CREATE"
+                            android:textColor="@color/colorAccent"
+                            android:textSize="8sp" />
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tv_network_label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="15dp"
+                    android:background="@color/window_bg"
+                    android:elevation="1dp"
+                    android:paddingStart="4dp"
+                    android:paddingEnd="4dp"
+                    android:text="NETWORK"
+                    android:textColor="@color/colorAccent"
+                    android:textSize="8.5sp"
+                    android:textStyle="bold" />
+            </RelativeLayout>
+
+            <!-- Login & Password -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="38dp"
+                android:layout_marginStart="18dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginEnd="18dp"
+                android:background="@drawable/rj_edittext_bg"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:layout_width="50dp"
+                    android:layout_height="38dp"
+                    android:background="@drawable/rj_edittext_icon_bg"
+                    android:padding="10dp"
+                    android:src="@drawable/account_login"
+                    app:tint="#FFFFFF" />
+
+                <EditText
+                    android:id="@+id/x_username"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:background="@null"
+                    android:hint="Username"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="8dp"
+                    android:textColor="@color/textColor"
+                    android:textSize="12sp"
+                    android:singleLine="true"
+                    android:inputType="text"
+                    android:textStyle="bold" />
+
+                <View
+                    android:layout_width="1dp"
+                    android:layout_height="match_parent"
+                    android:background="@color/colorAccent" />
+
+                <TextView
+                    android:id="@+id/ac_xp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="12dp"
+                    android:maxLines="1"
+                    android:ellipsize="end"
+                    android:text="Validity: -- Days"
+                    android:textColor="@color/colorAccent"
+                    android:textSize="10.5sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="38dp"
+                android:layout_marginStart="18dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="18dp"
+                android:background="@drawable/rj_edittext_bg"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:layout_width="50dp"
+                    android:layout_height="38dp"
+                    android:background="@drawable/rj_edittext_icon_bg"
+                    android:padding="10dp"
+                    android:src="@drawable/ic_password"
+                    app:tint="#FFFFFF" />
+
+                <EditText
+                    android:id="@+id/x_password"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:background="@null"
+                    android:hint="Password"
+                    android:inputType="textPassword"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="8dp"
+                    android:textColor="@color/textColor"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+
+                <ImageView
+                    android:id="@+id/show_password"
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:layout_marginEnd="13dp"
+                    app:srcCompat="@drawable/ic_eye"
+                    app:tint="@color/colorAccent" />
+            </LinearLayout>
+
+            <!-- START BUTTON REDESIGN (Fixed size to prevent RTL layout collapse) -->
+            <RelativeLayout
+                android:layout_width="140dp"
+                android:layout_height="140dp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="20dp"
+                android:gravity="center">
+
+                <!-- Circular Progress -->
+                <com.cybersabvpn.sabdevz.view.CircleProgressBar
+                    android:id="@+id/circle_progress"
+                    android:layout_width="133dp"
+                    android:layout_height="133dp"
+                    android:layout_centerInParent="true"
+                    app:progress="0"
+                    app:progressBarThickness="6dp"
+                    app:progressbarColor="@color/dataOut" />
+
+                <!-- Main Button Circle with the Selector (border guhit) -->
+                <RelativeLayout
+                    android:id="@+id/btn_click_area"
+                    android:layout_width="110dp"
+                    android:layout_height="110dp"
+                    android:layout_centerInParent="true"
+                    android:background="@drawable/button_bg_selector">
+
+                    <TextView
+                        android:id="@+id/btn_connect_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerInParent="true"
+                        android:text="START"
+                        android:textAllCaps="true"
+                        android:textColor="@color/dataOut"
+                        android:textSize="16sp"
+                        android:textStyle="bold" />
+
+                    <!-- Keep ID btn_connect for Java compatibility -->
+                    <androidx.appcompat.widget.AppCompatButton
+                        android:id="@+id/btn_connect"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="@android:color/transparent"
+                        android:onClick="onClick" />
+                </RelativeLayout>
+
+                <!-- Hidden for compatibility -->
+                <com.cybersabvpn.sabdevz.view.RotateLoading
+                    android:id="@+id/mRotateLoading"
+                    android:layout_width="1dp"
+                    android:layout_height="1dp"
+                    android:visibility="gone" />
+
+                <ImageView
+                    android:id="@+id/btn_connect_icon"
+                    android:layout_width="1dp"
+                    android:layout_height="1dp"
+                    android:visibility="gone" />
+            </RelativeLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+</RelativeLayout>
